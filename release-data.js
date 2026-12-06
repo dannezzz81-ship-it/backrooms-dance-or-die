@@ -1,0 +1,1 @@
+window.backroomsRelease = {"version":"1.0.0","date":"2026-12-06","repo":"dannezzz81-ship-it/backrooms-dance-or-die","download":"https://github.com/dannezzz81-ship-it/backrooms-dance-or-die/releases/latest/download/BackroomsSetup.exe","notes":"Första officiella Windows-versionen med installerare, launcher, signerade uppdateringar och stöd för onlinelobbyer."};
